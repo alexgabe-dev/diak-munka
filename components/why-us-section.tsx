@@ -27,14 +27,14 @@ const features = [
   },
 ]
 
-export function WhyDelegoSection() {
+export function WhyUsSection() {
   return (
     <section id="about" className="bg-secondary/50 py-16 lg:py-24">
       <div className="mx-auto max-w-7xl px-4 lg:px-8">
         {/* Section header */}
         <div className="mb-12 text-center">
           <h2 className="mb-4 text-3xl font-extrabold text-foreground lg:text-5xl text-balance">
-            Miért a Delego?
+            Miért a Diák Munka?
           </h2>
           <p className="mx-auto max-w-2xl text-lg text-muted-foreground text-pretty">
             Több mint 10 éve segítjük a diákokat, hogy megtalálják a számukra ideális munkát.

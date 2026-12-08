@@ -119,7 +119,7 @@ export function Footer() {
         {/* Bottom bar */}
         <div className="mt-12 flex flex-col items-center justify-between gap-4 border-t border-border pt-8 sm:flex-row">
           <p className="text-sm text-muted-foreground">
-            © {new Date().getFullYear()} Delego Diák Iskolaszövetkezet. Minden jog fenntartva.
+            © {new Date().getFullYear()} Diák Munka. Minden jog fenntartva.
           </p>
           <p className="text-sm text-muted-foreground">
             Készítette: Gábor Sándor

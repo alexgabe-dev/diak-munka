@@ -4,7 +4,7 @@
 @custom-variant dark (&:is(.dark *));
 
 :root {
-  /* Delego Brand Colors */
+  /* Brand Colors */
   --background: #F7F8FA;
   --foreground: #1F2937;
   --card: #FFFFFF;
@@ -12,7 +12,7 @@
   --popover: #FFFFFF;
   --popover-foreground: #1F2937;
   
-  /* Primary - Delego Blue */
+  /* Primary - Blue */
   --primary: #68ccda;
   --primary-foreground: #FFFFFF;
   

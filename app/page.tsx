@@ -2,7 +2,7 @@ import { Navbar } from '@/components/navbar'
 import { HeroSection } from '@/components/hero-section'
 import { SearchSection } from '@/components/search-section'
 import { FeaturedJobsSection } from '@/components/featured-jobs-section'
-import { WhyDelegoSection } from '@/components/why-delego-section'
+import { WhyUsSection } from '@/components/why-us-section'
 import { StatsSection } from '@/components/stats-section'
 import { Footer } from '@/components/footer'
 
@@ -14,7 +14,7 @@ export default function HomePage() {
         <HeroSection />
         <SearchSection />
         <FeaturedJobsSection />
-        <WhyDelegoSection />
+        <WhyUsSection />
         <StatsSection />
       </main>
       <Footer />
