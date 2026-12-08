@@ -10,7 +10,7 @@ const poppins = Poppins({
 })
 
 export const metadata: Metadata = {
-  title: 'Delego Diák | A jövőd itt kezdődik!',
+  title: 'Diák Munka | A jövőd itt kezdődik!',
   description: 'Találd meg a hozzád illő diákmunkát egyszerűen és gyorsan. Gyors jelentkezés, rugalmas munkák, heti fizetés.',
   keywords: ['diákmunka', 'iskolaszövetkezet', 'állás', 'diák', 'munka', 'részfoglalkozás'],
 }
